@@ -31,6 +31,7 @@
     <div class="features-layout">
       <nav class="cat-nav" aria-label="Feature areas">
           <a href="#editing">Writing Java</a>
+          <a href="#builds">Projects and builds</a>
           <a href="#git">Git</a>
           <a href="#agents">Worktrees and agents</a>
           <a href="#run">Run and debug</a>
@@ -126,6 +127,54 @@
           </figure>
           <span class="lb-next"></span>
           <a class="lb-close" href="#settings-colours" aria-label="Close">×</a>
+        </div>
+      </section>
+      <section class="feature-cat" id="builds">
+        <h2>Projects and builds</h2>
+        <p class="lead-left">Open a Maven, Gradle or sbt project and its libraries come with it.</p>
+        <div class="feature-grid">
+          <figure class="feature" id="build-import-ask">
+            <a class="thumb" href="#shot-build-import-ask"><img src="images/features/build-import-ask.png" alt="Import a build" width="1440" height="900" loading="lazy"></a>
+            <figcaption><h3>Import a build</h3><p>Open a folder with a pom.xml, build.gradle or build.sbt and decaf4j offers to import it. Importing runs the project&#x27;s build, so it asks first.</p></figcaption>
+          </figure>
+          <figure class="feature" id="build-import">
+            <a class="thumb" href="#shot-build-import"><img src="images/features/build-import.png" alt="Libraries" width="1440" height="900" loading="lazy"></a>
+            <figcaption><h3>Libraries</h3><p>decaf4j asks Maven, Gradle or sbt for the libraries, so it sees what your build sees. They are listed under External Libraries, and it reimports when a build file changes.</p></figcaption>
+          </figure>
+          <figure class="feature" id="library-outline">
+            <a class="thumb" href="#shot-library-outline"><img src="images/features/library-outline.png" alt="Library classes" width="1440" height="900" loading="lazy"></a>
+            <figcaption><h3>Library classes</h3><p>Ctrl+click into a library to read its source. A library without sources opens as an outline of its classes.</p></figcaption>
+          </figure>
+        </div>
+        <div class="lightbox" id="shot-build-import-ask" role="dialog" aria-label="Import a build">
+          <a class="lb-backdrop" href="#build-import-ask" aria-label="Close"></a>
+          <span class="lb-prev"></span>
+          <figure>
+            <img src="images/features/build-import-ask.png" alt="Import a build" width="1440" height="900" loading="lazy">
+            <figcaption><strong>Import a build</strong> · 1 of 3 in Projects and builds</figcaption>
+          </figure>
+          <a class="lb-next" href="#shot-build-import" aria-label="Next screenshot">›</a>
+          <a class="lb-close" href="#build-import-ask" aria-label="Close">×</a>
+        </div>
+        <div class="lightbox" id="shot-build-import" role="dialog" aria-label="Libraries">
+          <a class="lb-backdrop" href="#build-import" aria-label="Close"></a>
+          <a class="lb-prev" href="#shot-build-import-ask" aria-label="Previous screenshot">‹</a>
+          <figure>
+            <img src="images/features/build-import.png" alt="Libraries" width="1440" height="900" loading="lazy">
+            <figcaption><strong>Libraries</strong> · 2 of 3 in Projects and builds</figcaption>
+          </figure>
+          <a class="lb-next" href="#shot-library-outline" aria-label="Next screenshot">›</a>
+          <a class="lb-close" href="#build-import" aria-label="Close">×</a>
+        </div>
+        <div class="lightbox" id="shot-library-outline" role="dialog" aria-label="Library classes">
+          <a class="lb-backdrop" href="#library-outline" aria-label="Close"></a>
+          <a class="lb-prev" href="#shot-build-import" aria-label="Previous screenshot">‹</a>
+          <figure>
+            <img src="images/features/library-outline.png" alt="Library classes" width="1440" height="900" loading="lazy">
+            <figcaption><strong>Library classes</strong> · 3 of 3 in Projects and builds</figcaption>
+          </figure>
+          <span class="lb-next"></span>
+          <a class="lb-close" href="#library-outline" aria-label="Close">×</a>
         </div>
       </section>
       <section class="feature-cat" id="git">

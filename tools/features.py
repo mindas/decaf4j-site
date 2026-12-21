@@ -26,6 +26,16 @@ AREAS = [
         ("settings-colours", "Colour schemes",
          "Pick a colour scheme, or copy one and change it."),
     ]),
+    ("builds", "Projects and builds", "Open a Maven, Gradle or sbt project and its libraries come with it.", [
+        ("build-import-ask", "Import a build",
+         "Open a folder with a pom.xml, build.gradle or build.sbt and decaf4j offers to import it. Importing runs the "
+         "project's build, so it asks first."),
+        ("build-import", "Libraries",
+         "decaf4j asks Maven, Gradle or sbt for the libraries, so it sees what your build sees. They are listed under "
+         "External Libraries, and it reimports when a build file changes."),
+        ("library-outline", "Library classes",
+         "Ctrl+click into a library to read its source. A library without sources opens as an outline of its classes."),
+    ]),
     ("git", "Git", "decaf4j uses the git and gh already on your machine.", [
         ("git-menu", "Git menu",
          "Commit, push, pull, switch branches, stash and open pull requests from here."),

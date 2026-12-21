@@ -379,6 +379,7 @@ h3 {
 
 .features-layout:not(:has(.feature-cats :target)) .cat-nav a:first-child,
 .features-layout:has(#editing:target, #editing :target) .cat-nav a[href="#editing"],
+.features-layout:has(#builds:target, #builds :target) .cat-nav a[href="#builds"],
 .features-layout:has(#git:target, #git :target) .cat-nav a[href="#git"],
 .features-layout:has(#agents:target, #agents :target) .cat-nav a[href="#agents"],
 .features-layout:has(#run:target, #run :target) .cat-nav a[href="#run"],
@@ -535,6 +536,7 @@ h3 {
 
   .features-layout:not(:has(.feature-cats :target)) .cat-nav a:first-child,
   .features-layout:has(#editing:target, #editing :target) .cat-nav a[href="#editing"],
+  .features-layout:has(#builds:target, #builds :target) .cat-nav a[href="#builds"],
 .features-layout:has(#git:target, #git :target) .cat-nav a[href="#git"],
 .features-layout:has(#agents:target, #agents :target) .cat-nav a[href="#agents"],
 .features-layout:has(#run:target, #run :target) .cat-nav a[href="#run"],
