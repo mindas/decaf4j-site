@@ -114,12 +114,11 @@ def main():
     if missing:
         raise SystemExit("No screenshot for: " + ", ".join(missing))
     links = "\n".join(
-        f'          <a href="#{area_id}"><span>{e(title)}</span><span class="count">{len(shots)}</span></a>'
-        for area_id, title, _, shots in AREAS
+        f'          <a href="#{area_id}">{e(title)}</a>'
+        for area_id, title, _, _ in AREAS
     )
     areas = "\n".join(area(*a) for a in AREAS)
     body = f'''    <h1>Features</h1>
-    <p class="lead-left">What decaf4j does, with screenshots. Choose an area; click a screenshot to see it full size.</p>
     <div class="features-layout">
       <nav class="cat-nav" aria-label="Feature areas">
 {links}
