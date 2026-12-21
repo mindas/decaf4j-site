@@ -19,7 +19,8 @@ Every page has the same top bar and footer, written out in each file: a change t
 - **A feature screenshot:** save it, 1440×900, as `images/features/NAME.png`, add it to its area in the list at the top
   of `tools/features.py` (a new area goes there too), and run `python3 tools/features.py`. It writes `features.html`:
   the areas down the side, one area's screenshots at a time, and each screenshot full size with the previous and next
-  one of its area, all without JavaScript. Don't edit `features.html` by hand.
+  one of its area, all without JavaScript; `features.js` only adds keys (Esc closes a screenshot, the arrows go to
+  the previous and next). Don't edit `features.html` by hand.
 - **A contributor:** save their GitHub avatar at 192 px as `images/contributors/LOGIN.png`
   (`https://avatars.githubusercontent.com/LOGIN?s=192`), and add a card to `contributors.html`, in alphabetical
   order. The site keeps its own copies of images and loads nothing from other sites.

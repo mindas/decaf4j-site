@@ -139,6 +139,7 @@ def main():
     start = template.index('  <main class="wrap page">\n') + len('  <main class="wrap page">\n')
     end = template.index("  </main>")
     page = template[:start] + body + template[end:]
+    page = page.replace("</body>", '  <script src="features.js" defer></script>\n</body>')
     page = page.replace("<title>Releases · decaf4j</title>", "<title>Features · decaf4j</title>")
     page = page.replace(
         'content="decaf4j releases and downloads."',
