@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Changelog · decaf4j</title>
+  <meta name="description" content="What changed in decaf4j, version by version.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Site">
+      <a class="nav-home" href="./"><img src="favicon.svg" alt="" width="28" height="28"> decaf4j</a>
+      <span class="nav-links">
+        <a href="./">Home</a>
+        <a href="releases.html">Releases</a>
+        <a href="changelog.html" aria-current="page">Changelog</a>
+        <a href="contributors.html">Contributors</a>
+        <a class="nav-github" href="https://github.com/mindas/decaf4j">GitHub</a>
+      </span>
+    </nav>
+  </header>
+
+  <main class="wrap page">
+    <h1>Changelog</h1>
+    <p class="lead-left">
+      What changed in decaf4j, newest first. Every change is in the
+      <a href="https://github.com/mindas/decaf4j/commits/main">commit history</a>.
+    </p>
+
+    <section class="release">
+      <h2 id="unreleased">Unreleased</h2>
+
+      <h3>Added</h3>
+      <ul>
+        <li>
+          Database statements have a time limit, five minutes unless a profile says otherwise, which decaf4j sets on the
+          server itself. A statement then stops even when decaf4j quits or loses its connection.
+          <span class="date">2026-12-18</span>
+        </li>
+        <li>Mermaid diagrams in the Markdown preview, drawn as GitHub draws them. <span class="date">2026-12-18</span></li>
+        <li>
+          The Activity Monitor: where decaf4j's CPU goes, and background work you can turn off.
+          <span class="date">2026-12-16</span>
+        </li>
+        <li>HTML and Markdown previews. <span class="date">2026-12-16</span></li>
+        <li>
+          A <code>--changes FOLDER REVISION</code> start option: the project, with a window of what differs from
+          <code>REVISION</code>. <span class="date">2026-12-16</span>
+        </li>
+        <li>
+          On macOS, <code>mac-app.sh</code> makes a decaf4j app for the Dock and Spotlight, and the Dock shows decaf4j's
+          name and icon. <span class="date">2026-12-15</span>
+        </li>
+        <li>decaf4j's first public source. <span class="date">2026-12-15</span></li>
+      </ul>
+
+      <h3>Changed</h3>
+      <ul>
+        <li>
+          Worktrees' commits and changed files are counted only while the Worktrees tool window shows, and git indexes
+          that are slow to read are refreshed, so git uses far less CPU. <span class="date">2026-12-16</span>
+        </li>
+      </ul>
+
+      <h3>Fixed</h3>
+      <ul>
+        <li>
+          The first run works with the BSD checksum tools that newer macOS has. <span class="date">2026-12-15</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>
+      decaf4j is free and open source under the
+      <a href="https://github.com/mindas/decaf4j/blob/main/LICENSE">Apache License 2.0</a>.
+      IntelliJ IDEA is a trademark of JetBrains s.r.o.; decaf4j is not affiliated with or endorsed by JetBrains.
+    </p>
+    <p>
+      <a href="https://github.com/mindas/decaf4j">decaf4j on GitHub</a> ·
+      <a href="https://github.com/mindas/decaf4j-site">this site's source</a> ·
+      This site sets no cookies and loads nothing from other sites.
+    </p>
+  </footer>
+</body>
+</html>
