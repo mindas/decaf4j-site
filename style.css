@@ -228,6 +228,22 @@ h3 {
   color: var(--muted);
 }
 
+.why {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.why article {
+  border-left: 3px solid var(--orange);
+  padding: 4px 0 4px 20px;
+}
+
+.placeholder {
+  color: var(--muted);
+  font-style: italic;
+}
+
 .note {
   color: var(--muted);
   border-left: 3px solid var(--orange);
