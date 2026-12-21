@@ -137,9 +137,10 @@ pre code {
 }
 
 .tagline {
-  color: var(--muted);
-  font-size: 1.15em;
-  margin: 8px 0 24px;
+  color: var(--text);
+  font-size: 1.5em;
+  font-weight: 600;
+  margin: 12px 0 24px;
 }
 
 .lead {
