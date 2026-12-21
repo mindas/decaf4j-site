@@ -357,15 +357,18 @@ h3 {
   align-self: start;
   display: flex;
   flex-direction: column;
-  gap: 4px;
 }
 
 .cat-nav a {
   display: block;
-  padding: 8px 12px;
-  border-radius: 6px;
+  padding: 12px 14px;
   border-left: 3px solid transparent;
+  border-bottom: 1px solid var(--line);
   color: var(--muted);
+}
+
+.cat-nav a:first-child {
+  border-top: 1px solid var(--line);
 }
 
 .cat-nav a:hover {
@@ -523,7 +526,8 @@ h3 {
     gap: 8px;
   }
 
-  .cat-nav a {
+  .cat-nav a,
+  .cat-nav a:first-child {
     padding: 6px 12px;
     border: 1px solid var(--line);
     border-radius: 16px;
