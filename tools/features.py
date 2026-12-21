@@ -12,58 +12,55 @@ import html
 from pathlib import Path
 
 AREAS = [
-    ("editing", "Writing Java", "An editor that understands Java 28, with the keys you know.", [
-        ("editor", "Java 28, preview features on",
-         "Value records, sealed types and pattern switches are understood as you type, because javac itself analyses the code."),
+    ("editing", "Writing Java", "The editor, and what it knows about your code.", [
+        ("editor", "Java 28 with preview features",
+         "decaf4j runs javac on your code as you type, so new syntax like value records just works."),
         ("errors", "Errors as you type",
-         "Each file is checked in the background. Errors are underlined, counted in the status bar, and explained when you point at them."),
+         "Mistakes get a red underline. Hover over one to read javac's message."),
         ("completion", "Code completion",
-         "Completion knows the types: it offers the members of what comes before the dot, with their parameters and return types."),
+         "Type a dot and pick from the methods that type actually has."),
         ("search-everywhere", "Search Everywhere",
-         "Press Shift twice to find a class or a file by name. Other worktrees' copies are left out unless you ask for them."),
+         "Press Shift twice and type part of a class or file name."),
         ("keymap", "IntelliJ IDEA's keys",
-         "Every action has the keys IntelliJ IDEA gives it on your system, and you can change any of them."),
+         "The shortcuts are the ones IntelliJ IDEA uses. Change any of them in Settings."),
         ("settings-colours", "Colour schemes",
-         "decaf4j's own colour schemes, with a preview of the editor, the console and git's colours. Copy one to make your own."),
+         "Pick a colour scheme, or copy one and change it."),
     ]),
-    ("git", "Git", "Git through the git and gh you have installed: nothing is reimplemented.", [
-        ("git-menu", "Everything in the Git menu",
-         "Commit, push, pull, branches, stashes, worktrees, pull requests, history and blame."),
+    ("git", "Git", "decaf4j uses the git and gh already on your machine.", [
+        ("git-menu", "Git menu",
+         "Commit, push, pull, switch branches, stash and open pull requests from here."),
         ("git-log", "Log",
-         "The commits of one branch or all of them, each with its changes, and Squash for a run of commits."),
-        ("diff", "Side-by-side diff",
-         "Changed lines and the words within them. The side you can change is the file itself, so you edit and save in place."),
-        ("merge", "Three-way merge",
-         "Yours on the left, theirs on the right and the result between. Changes that don't conflict are applied in one click."),
+         "Browse the history of one branch or all of them. Select commits to see what changed, or to squash them."),
+        ("diff", "Diff",
+         "Two versions side by side, with the changed words highlighted. When one side is your working copy, you can edit it "
+         "right there."),
+        ("merge", "Merge conflicts",
+         "Yours on the left, theirs on the right, the result in the middle. Changes that don't clash go in with one click."),
     ]),
-    ("agents", "Worktrees and agents", "Several coding agents at once, each in its own worktree and terminal.", [
-        ("worktrees", "Worktrees and their agents",
-         "Every worktree with its branch, base, changes and agent. An agent that asks something shows as Needs you, in the list and in "
-         "the status bar."),
-        ("terminal", "A terminal of its own",
-         "xterm-compatible, with 256 colours and true colour. Terminal tabs come back when the project opens again."),
+    ("agents", "Worktrees and agents", "Run several coding agents side by side, each in its own worktree.", [
+        ("worktrees", "Worktrees",
+         "One row per worktree: its branch, its changes and the agent running in it. When an agent is waiting for an answer, "
+         "it says so here and in the status bar."),
+        ("terminal", "Terminal",
+         "A built-in terminal with full colour. Your tabs reopen with the project."),
     ]),
-    ("run", "Run and debug",
-     "Run a file as it is or in its project's build, and debug it with the JDK's own debugger interface.", [
+    ("run", "Run and debug", "Run a file on its own or through Maven or Gradle, and debug it.", [
         ("debugger", "Debugger",
-         "Breakpoints, stepping, the stack and variables, with records shown field by field, and expressions to evaluate."),
+         "Set breakpoints, step through the code and look inside variables. Type an expression to evaluate it."),
     ]),
-    ("databases", "Databases", "PostgreSQL, MySQL and MariaDB, through the JDBC driver you choose.", [
+    ("databases", "Databases", "A SQL client for PostgreSQL, MySQL and MariaDB.", [
         ("connection", "Connections",
-         "decaf4j comes with no drivers: it points to the download and finds driver jars in Maven's cache. Passwords stay out of the "
-         "project."),
-        ("db-query", "SQL consoles",
-         "Run SQL against a connection and browse its tables. Results say how long the server took."),
+         "decaf4j doesn't ship database drivers. It finds the ones already in your Maven cache, or you add the jar yourself."),
+        ("db-query", "SQL console",
+         "Write a query, press Ctrl+Enter, get a table of results."),
         ("db-plan", "Query plans",
-         "EXPLAIN and EXPLAIN ANALYZE drawn as a diagram, coloured by how each table is read. Choose a step to see what the server said "
-         "of it."),
+         "See how the database runs a query. Red boxes are full table scans."),
     ]),
-    ("tools", "Previews and monitoring",
-     "Previews for the documents next to your code, and a view of where decaf4j's CPU goes.", [
-        ("markdown-preview", "Markdown and HTML previews",
-         "Live previews of Markdown and HTML, with Mermaid diagrams drawn as GitHub draws them."),
+    ("tools", "Previews and monitoring", "Markdown and HTML previews, and a look at decaf4j's own CPU use.", [
+        ("markdown-preview", "Markdown preview",
+         "Switch a Markdown or HTML file to Preview to see it rendered, Mermaid diagrams included."),
         ("activity-monitor", "Activity Monitor",
-         "What decaf4j spends CPU on, by kind of work and project. Background work you don't need can be switched off."),
+         "Shows what is using CPU inside decaf4j. Untick background work you don't need."),
     ]),
 ]
 
