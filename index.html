@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>decaf4j: a Java IDE built on Swing</title>
+  <meta name="description" content="decaf4j is a free, open-source Java IDE built on Swing and JDK 28, with IntelliJ IDEA's keys, git worktrees, its own terminal, a debugger and a database client.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap nav">
+      <a class="nav-home" href="./"><img src="favicon.svg" alt="" width="28" height="28"> decaf4j</a>
+      <span class="nav-links">
+        <a href="#features">Features</a>
+        <a class="wide-only" href="#start">Get started</a>
+        <a href="https://github.com/mindas/decaf4j">GitHub</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1><img src="images/logo.svg" alt="decaf4j" width="1265" height="410"></h1>
+      <p class="tagline">Java, with the understanding taken out.</p>
+      <p class="lead">
+        A Java IDE built on Swing, running on JDK 28 with Java's newest features switched on. It has IntelliJ IDEA's keys, a
+        git client, its own terminal, a debugger and a database client. You need no build tool to build it: a script
+        downloads what it needs and compiles it with <code>javac</code>.
+      </p>
+      <p class="actions">
+        <a class="button primary" href="#start">Get started</a>
+        <a class="button" href="https://github.com/mindas/decaf4j">Source on GitHub</a>
+      </p>
+      <figure class="shot">
+        <img src="images/editor.png" alt="decaf4j editing a Java value record, with the project tree on the left and the status bar showing no problems" width="1440" height="900">
+      </figure>
+    </section>
+
+    <section id="features" class="wrap">
+      <h2>What it does</h2>
+      <div class="grid">
+        <article>
+          <h3>Java, read as you type</h3>
+          <p>
+            decaf4j analyses Java itself, as you type: errors in the editor and the gutter, Ctrl+click to a declaration,
+            and Reformat Code and Optimize Imports with IntelliJ IDEA's code style settings. It runs on JDK 28 with
+            preview features on, so value classes and records are at home.
+          </p>
+        </article>
+        <article>
+          <h3>Your keys already work</h3>
+          <p>
+            Every action has the keys IntelliJ IDEA gives it by default, and you can change any of them in Settings.
+          </p>
+        </article>
+        <article>
+          <h3>Git, worktrees and agents</h3>
+          <p>
+            Git through the <code>git</code> you have installed, with GitHub through <code>gh</code>. Worktrees come
+            first: each can have its own terminal tabs, where coding agents such as Claude Code run, and an agent can
+            drive decaf4j over MCP.
+          </p>
+        </article>
+        <article>
+          <h3>Diff and merge</h3>
+          <p>
+            Side-by-side diffs and three-way merges, also from the command line: <code>--diff</code> and
+            <code>--merge</code> let decaf4j serve as git's difftool and mergetool.
+          </p>
+        </article>
+        <article>
+          <h3>Build, run and debug</h3>
+          <p>
+            Maven and Gradle projects open with their libraries, and sbt builds can be imported. Run configurations run
+            a file as it is or in its project's build, and the debugger uses the JDK's own Java Debug Interface.
+          </p>
+        </article>
+        <article>
+          <h3>A terminal of its own</h3>
+          <p>
+            An xterm-compatible terminal with 256 colours and true colour, written for decaf4j without a terminal
+            library.
+          </p>
+        </article>
+        <article>
+          <h3>Databases</h3>
+          <p>
+            Query PostgreSQL, MySQL and MariaDB through JDBC, with the drivers you choose, and read query plans drawn
+            from the server's <code>EXPLAIN</code>.
+          </p>
+        </article>
+        <article>
+          <h3>Where the CPU goes</h3>
+          <p>
+            The Activity Monitor shows what decaf4j spends CPU on, and for which project. Background work you don't
+            need can be switched off, in one project or in all of them.
+          </p>
+        </article>
+        <article>
+          <h3>Previews and diagrams</h3>
+          <p>
+            HTML and Markdown files have a live preview, and Mermaid diagrams in Markdown are drawn as GitHub draws
+            them.
+          </p>
+        </article>
+      </div>
+      <figure class="shot">
+        <img src="images/markdown-preview.png" alt="decaf4j's Markdown preview showing a Mermaid flowchart and a sequence diagram" width="1440" height="900" loading="lazy">
+      </figure>
+    </section>
+
+    <section id="start" class="wrap">
+      <h2>Get started</h2>
+      <p>
+        decaf4j runs on macOS with Apple Silicon and on Linux. You need <code>git</code> and an internet connection the
+        first time, and no Java: decaf4j downloads the JDK 28 early-access build it runs on.
+      </p>
+<pre><code>git clone https://github.com/mindas/decaf4j.git
+cd decaf4j
+./run.sh</code></pre>
+      <p>
+        The first run takes a minute or so. It downloads the JDK and the libraries, checking each one's checksum, then
+        compiles decaf4j. Later runs start straight away.
+      </p>
+<pre><code>./run.sh ~/projects/foo                            # open a folder as the project
+./run.sh --diff LEFT RIGHT                         # compare two files
+./run.sh --merge BASE OURS THEIRS --output FILE    # three-way merge</code></pre>
+      <p>
+        On a Mac, <code>./mac-app.sh</code> makes a decaf4j app for the Dock and Spotlight. The
+        <a href="https://github.com/mindas/decaf4j#readme">README</a> has the details, other JDKs and troubleshooting.
+      </p>
+      <p class="note">
+        decaf4j is a young project and a proof of concept: expect rough edges, and tell us about them in
+        <a href="https://github.com/mindas/decaf4j/issues">GitHub issues</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>
+      decaf4j is free and open source under the
+      <a href="https://github.com/mindas/decaf4j/blob/main/LICENSE">Apache License 2.0</a>.
+      IntelliJ IDEA is a trademark of JetBrains s.r.o.; decaf4j is not affiliated with or endorsed by JetBrains.
+    </p>
+    <p>This site sets no cookies and loads nothing from other sites.</p>
+  </footer>
+</body>
+</html>
